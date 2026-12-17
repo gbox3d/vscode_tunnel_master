@@ -10,12 +10,12 @@
 
 ```bash
 mkdir -p ~/Downloads && cd ~/Downloads &&
-base='https://raw.githubusercontent.com/gbox3d/vscode_tunnel_mater/main/dist' &&
+base='https://raw.githubusercontent.com/gbox3d/vscode_tunnel_master/main/dist' &&
 wget -O vscode-tunnel-master-0.1.0.tar.gz "$base/vscode-tunnel-master-0.1.0.tar.gz" &&
 wget -O vscode-tunnel-master-0.1.0.tar.gz.sha256 "$base/vscode-tunnel-master-0.1.0.tar.gz.sha256"
 ```
 
-`wget`이 없는 Ubuntu에서는 `sudo apt-get update && sudo apt-get install wget ca-certificates`로 준비하세요. 브라우저에서도 [설치 압축본](https://raw.githubusercontent.com/gbox3d/vscode_tunnel_mater/main/dist/vscode-tunnel-master-0.1.0.tar.gz)과 [체크섬](https://raw.githubusercontent.com/gbox3d/vscode_tunnel_mater/main/dist/vscode-tunnel-master-0.1.0.tar.gz.sha256)을 받을 수 있습니다.
+`wget`이 없는 Ubuntu에서는 `sudo apt-get update && sudo apt-get install wget ca-certificates`로 준비하세요. 브라우저에서도 [설치 압축본](https://raw.githubusercontent.com/gbox3d/vscode_tunnel_master/main/dist/vscode-tunnel-master-0.1.0.tar.gz)과 [체크섬](https://raw.githubusercontent.com/gbox3d/vscode_tunnel_master/main/dist/vscode-tunnel-master-0.1.0.tar.gz.sha256)을 받을 수 있습니다.
 
 ## 2. Ubuntu에서 검사하고 압축 풀기
 
